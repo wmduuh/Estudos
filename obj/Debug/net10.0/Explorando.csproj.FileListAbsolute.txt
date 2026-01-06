@@ -1,0 +1,14 @@
+C:\project\Explorando\bin\Debug\net10.0\Explorando.exe
+C:\project\Explorando\bin\Debug\net10.0\Explorando.deps.json
+C:\project\Explorando\bin\Debug\net10.0\Explorando.runtimeconfig.json
+C:\project\Explorando\bin\Debug\net10.0\Explorando.dll
+C:\project\Explorando\bin\Debug\net10.0\Explorando.pdb
+C:\project\Explorando\obj\Debug\net10.0\Explorando.GeneratedMSBuildEditorConfig.editorconfig
+C:\project\Explorando\obj\Debug\net10.0\Explorando.AssemblyInfoInputs.cache
+C:\project\Explorando\obj\Debug\net10.0\Explorando.AssemblyInfo.cs
+C:\project\Explorando\obj\Debug\net10.0\Explorando.csproj.CoreCompileInputs.cache
+C:\project\Explorando\obj\Debug\net10.0\Explorando.dll
+C:\project\Explorando\obj\Debug\net10.0\refint\Explorando.dll
+C:\project\Explorando\obj\Debug\net10.0\Explorando.pdb
+C:\project\Explorando\obj\Debug\net10.0\Explorando.genruntimeconfig.cache
+C:\project\Explorando\obj\Debug\net10.0\ref\Explorando.dll

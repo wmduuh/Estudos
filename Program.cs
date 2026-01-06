@@ -1,0 +1,12 @@
+﻿using Explorando.Models;
+Pessoa p1 = new Pessoa("josé eduardo", "santos sousa");
+Pessoa p2 = new Pessoa("vannessa karen", "araujo de souza");
+Curso curso = new Curso();
+curso.Nome = "Curso de C#";
+curso.Alunos = new List<Pessoa>();
+curso.AdicionarAluno(p1);
+curso.AdicionarAluno(p2);
+Console.WriteLine($"Curso: {curso.Nome}");
+Console.WriteLine("Alunos matriculados:");
+curso.ListarAlunos();
+Console.WriteLine($"Total de alunos: {curso.ObterQuantidadeAlunos()}");
